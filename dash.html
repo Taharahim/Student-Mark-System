@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Student Marksheet System</title>
+    <link rel="stylesheet" href="dash.css" />
+  </head>
+  <body>
+    <h1 class="main-heading">Student Marksheet System</h1>
+    <section class="dashboard">
+      <h2 class="dash-head">Dashboard</h2>
+      <div class="align-btn">
+        <button type="button" class="dark-mode btn">Turn DarkTheme</button>
+      </div>
+      <table class="dash-body">
+        <tr>
+          <th class="heading">Total Students</th>
+          <td class="total tr"></td>
+        </tr>
+        
+        <tr>
+          <th class="heading">Topper Name</th>
+          <td class="Topper tr"></td>
+        </tr>
+        <tr>
+          <th class="heading">Passed Students</th>
+          <td class="passed tr"></td>
+        </tr>
+        <tr>
+          <th class="heading">Failed Students</th>
+          <td class="failed tr"></td>
+        </tr>
+      </table>
+    </section>
+      <section class="searching">
+        <h2 class="searcher">Search Result</h2>
+        <label for="search">Student Name</label>
+        <input
+          type="text"
+          maxlength="15"
+          id="search"
+          placeholder="Enter Student name"
+          required
+          />
+        </section>
+        
+        <table id="searched"> 
+        <thead id="head"> 
+          <tr >
+            <th>Student</th>
+            <th>Roll No</th>
+            <th>English</th>
+            <th>Science</th>
+            <th>Urdu</th>
+            <th>Islamiat</th>
+            <th>Comp</th>
+            <th>Math</th>
+            <th>Physics</th>
+            <th>Chemistry</th>
+            <th>Obtained Marks</th>
+            <th>Percentage</th>
+            <th>Grade</th>
+          </tr>
+        </thead>
+        <tbody id="search-add"></tbody>
+      </table>
+      <section class="status">
+
+        <section class="hide">
+          <form class="form">
+            <h2 class="add-heading">Student Marks Entry Form</h2>
+            <div class="align">
+              <label for="student-name">Student</label>
+              <input
+              type="text"
+            id="student-name"
+            placeholder="Add student name"
+            required
+            maxlength="20"/>
+            
+            <label for="roll-no">Roll Number</label>
+            <input
+            type="number"
+            id="roll-no"
+            required
+            max="99"
+            min="0"
+            />
+          </div>
+          
+          <div class="align">
+            <label for="english">English</label>
+            <input
+            type="number"min="0"
+            max="99"
+            id="english"
+            />
+            
+            <label for="science">Science</label>
+            <input
+          type="number"min="0" max="99"
+          id="science"
+          />
+        </div>
+        
+        <div class="align">
+          <label for="urdu">Urdu</label>
+          <input
+          type="number"min="0" max="99"
+          id="urdu"
+          />
+      <label for="islamiat">Islamiat</label>
+      <input
+      type="number"min="0" max="99"
+      id="islamiat"
+      />
+    </div>
+    
+        <div class="align">
+          <label for="computer">Comp</label>
+          <input
+          type="number"
+          max="99"min="0"
+          id="computer"
+          />
+          
+          <label for="math">Math</label>
+          <input
+          type="number"
+          min="0" max="99"
+          id="math"
+          />
+        </div>
+        
+        <div class="align">
+          <label for="physics">Physics</label>
+          <input
+          type="number"
+          max="99"
+          min="0" 
+          id="physics"
+          />
+          <label for="chemistry">Chemistry</label>
+          <input
+          type="number"
+          id="chemistry"
+          min="0" max="99"
+          />
+        </div>
+      </form>
+      <div class="align-btn">
+        <button type="submit" class="btn addBtn">Add</button>
+      </div>
+    </section>
+    
+    
+    <section class="result">
+      <table class="marksheet">
+        <thead> 
+          <tr id="header">
+            <th>Student</th>
+            <th>Roll No</th>
+            <th>English</th>
+            <th>Science</th>
+            <th>Social</th>
+            <th>Islamiat</th>
+            <th>Comp</th>
+            <th>Math</th>
+            <th>Physics</th>
+            <th>Chemistry</th>
+            <th>Obtained Marks</th>
+            <th>Percentage</th>
+            <th>Grade</th>
+            <th></th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="student-add">
+          <tr class="student-marks"></tr>
+        </tbody>
+      </table>
+    </section>
+  </section>
+    
+  </body>
+  <script src="dash.js"></script>
+</html>
+

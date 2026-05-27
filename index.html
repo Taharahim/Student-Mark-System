@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Marksheet System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="body">
+    <h1 class="main-heading">Student Marksheet System</h1>
+    <section class="align">
+        <form action="login" class="form">
+
+            <h2 class="login-heading">Login Page</h2>
+            <div class="input-align">
+                <label for="user-name">UserName</label>
+                <input type="text" id="user-name" maxlength="20" placeholder="Enter the UserName" required>
+            </div>
+            <div class="input-align">
+                
+                <div class="pass">
+                <label for="pass-word">Password</label>
+                    <input type="password"  id="pass-word" maxlength="15" placeholder="Enter the Password" required>
+                    <button type="button" id="show-btn" class="btn">Show</button>
+                </div>
+            </div>
+            <div class="login-heading">
+                <button class="submit-btn btn">Submit</button>
+                <button type="button" class="dark-mode btn">Turn DarkTheme</button>
+            </div>
+
+        </form>
+        </section>
+</body>
+<script src="login.js"></script>
+</html>
